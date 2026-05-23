@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Large model files (too big for GitHub - generate via notebooks/analysis.ipynb)
+models/user_sim_df.pkl
+models/reg_model.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
